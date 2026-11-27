@@ -144,7 +144,7 @@ export default function MusicPlayer({ autoPlaySignal }: MusicPlayerProps) {
   }, []);
 
   return (
-    <div className="fixed bottom-4 right-4 z-[60] select-none">
+    <div  className="fixed top-4 right-4 z-[60] select-none">
       <audio
         ref={audioRef}
         src="/music.mp3"
